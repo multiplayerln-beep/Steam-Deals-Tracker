@@ -1,7 +1,7 @@
 # Steam Deals Tracker 
-------------------------------------------------
 
-# Descripton
+
+# Description
 A Flutter-based mobile application for monitoring Steam game promotions and discounts in real-time, tracking historical pricing (All-Time Low), filtering games based on specific needs or preferences, and managing user preferences and wishlists. The application using CheapShark API to retrieve real-time discount offer data for PC/Steam games
 
 # Limitation :
